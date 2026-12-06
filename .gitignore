@@ -361,3 +361,13 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Extra Hygiene (Secrets, Caches & OS)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+Thumbs.db
+.DS_Store
+!.env.example
